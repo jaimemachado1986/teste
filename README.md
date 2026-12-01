@@ -1,13 +1,16 @@
-# Meu Site
+# Sorveteria Gelatto
 
-Site simples de uma página (HTML + CSS, sem dependências).
+Site estático de uma sorveteria fictícia, servido por Nginx em Docker.
 
-## Ver no computador
-Abra o `index.html` no navegador, ou rode `python3 -m http.server 8000` e acesse http://localhost:8000.
+## Rodar localmente
+```bash
+docker compose up -d --build
+```
+Acesse http://localhost:8080
 
 ## Publicar no VPS
 ```bash
-git clone <url-do-repositorio> /var/www/meusite
-cd /var/www/meusite && git pull   # para atualizar depois
+git clone <url-do-repositorio> sorveteria && cd sorveteria
+docker compose up -d --build
 ```
-Aponte o Nginx (ou Apache) para essa pasta.
+Para atualizar: `git pull && docker compose up -d --build`

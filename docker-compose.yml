@@ -1,0 +1,7 @@
+services:
+  sorveteria:
+    build: .
+    container_name: sorveteria
+    restart: unless-stopped
+    ports:
+      - "8080:80"

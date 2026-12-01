@@ -1,12 +1,21 @@
 * { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, sans-serif; color: #222; line-height: 1.6; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #3b2a30; line-height: 1.6; background: #fffaf5; }
 header { display: flex; justify-content: space-between; align-items: center;
-         padding: 1rem 2rem; background: #1f2937; color: #fff; }
-header h1 { margin: 0; font-size: 1.3rem; }
-nav a { color: #fff; margin-left: 1rem; text-decoration: none; }
+         padding: 1rem 2rem; background: #ff7aa8; color: #fff; position: sticky; top: 0; }
+header h1 { margin: 0; font-size: 1.5rem; }
+nav a { color: #fff; margin-left: 1rem; text-decoration: none; font-weight: 600; }
 nav a:hover { text-decoration: underline; }
-section { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.5rem; }
-.destaque { text-align: center; max-width: none; background: #eef2ff; }
-.cartoes { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-.cartao { padding: 1rem; border: 1px solid #ddd; border-radius: 8px; }
-footer { text-align: center; padding: 1.5rem; background: #f3f4f6; color: #555; }
+section { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+.destaque { text-align: center; max-width: none; background: linear-gradient(#ffe3ee, #fffaf5); padding: 4rem 1.5rem; }
+.destaque h2 { font-size: 2.2rem; margin: 0 0 .5rem; }
+.botao { display: inline-block; margin-top: 1rem; padding: .7rem 1.6rem; background: #ff7aa8;
+         color: #fff; border-radius: 999px; text-decoration: none; font-weight: 700; }
+.botao:hover { background: #f0558c; }
+.cartoes { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.cartao { padding: 1.2rem; border-radius: 16px; text-align: center; box-shadow: 0 2px 8px #0001; }
+.cartao span { font-size: 2.5rem; }
+.cartao h3 { margin: .3rem 0; }
+.cartao p { margin: 0 0 .5rem; }
+.morango { background: #ffd9e3; } .chocolate { background: #e6d2c6; } .pistache { background: #e0efc9; }
+.limao { background: #fff6bf; } .coco { background: #f4f0ea; } .doce { background: #f7dfb8; }
+footer { text-align: center; padding: 1.5rem; background: #ffe3ee; color: #7a5560; }
