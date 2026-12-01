@@ -2,10 +2,44 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Minha primeira página</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu Site</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body style="font-family: sans-serif; text-align: center; margin-top: 4rem;">
-  <h1>Olá, mundo! 👋</h1>
-  <p>Esta é a minha primeira página no GitHub.</p>
+<body>
+  <header>
+    <h1>Meu Site</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="destaque">
+    <h2>Uma frase de impacto aqui</h2>
+    <p>Explique em uma linha o que você faz.</p>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Conte quem você é e o que oferece.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <div class="cartoes">
+      <div class="cartao"><h3>Serviço 1</h3><p>Descrição curta.</p></div>
+      <div class="cartao"><h3>Serviço 2</h3><p>Descrição curta.</p></div>
+      <div class="cartao"><h3>Serviço 3</h3><p>Descrição curta.</p></div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>seu-email@exemplo.com</p>
+  </section>
+
+  <footer>© 2026 Meu Site</footer>
 </body>
 </html>
